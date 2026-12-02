@@ -1,5 +1,10 @@
 const prompt= require('prompt-sync')();
 let packages=prompt("How many packages did you deliver: ");
+let answer=pizzaDeliveries(packages);
+console.log(answer);
+
+
+function pizzaDeliveries(packages){
 
   let initialPay = 5000;
   let finalPay = 0;
@@ -16,7 +21,7 @@ let packages=prompt("How many packages did you deliver: ");
     finalPay = packages * 160 + initialPay;
   }
 
-  console.log("Your Final pay for delivering " + packages + " packages is " + finalPay);
-
+  return ("Your Final pay for delivering " + packages + " packages is " + finalPay);
+  }
 
 
