@@ -4,12 +4,12 @@ public static void main(String[] args) {
   Scanner input = new Scanner(System.in);
 System.out.println("How many packages did you deliver: ");
 int packages = input.nextInt();
-String answer = pizzaDiliveries(packages);
+String answer = Diliveries(packages);
 System.out.println(answer);
 
 
 }
-  public static String pizzaDiliveries(int packages){
+  public static String Diliveries(int packages){
 
 int initialPay = 5000;
 int finalPay = 0;
