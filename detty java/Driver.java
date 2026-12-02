@@ -1,9 +1,16 @@
-import java.util.Scanner;
+ import java.util.Scanner;
 public class Pizza {
 public static void main(String[] args) {
-Scanner input = new Scanner(System.in);
+  Scanner input = new Scanner(System.in);
 System.out.println("How many packages did you deliver: ");
 int packages = input.nextInt();
+String answer = pizzaDiliveries(packages);
+System.out.println(answer);
+
+
+}
+  public static String pizzaDiliveries(int packages){
+
 int initialPay = 5000;
 int finalPay = 0;
 if (packages < 0 || packages > 100) {
@@ -21,6 +28,7 @@ else if (packages >= 50 && packages <= 59 ) {
 else if ( packages < 50 ) {
      finalPay = (packages * 160) + initialPay;
     }
-System.out.printf("Your Final pay for delivering " + packages + " packages is " + finalPay );
+return ("Your Final pay for delivering " + packages + " packages is " + finalPay );
+
 }
 }
