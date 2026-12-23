@@ -10,7 +10,8 @@ def dice_roll(rolls):
 	return frequency
 	
 def table(frequency):
-	for sum in range(2, len(frequency)):
-		print(sum,frequency[sum])
+    print("\tSum\tFrequency")
+    for sum in range(2, len(frequency)):
+        print("\t",sum,"\t",frequency[sum])
 		
 table(dice_roll(36_000_000))
